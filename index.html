@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relay.africa | Future of Hiring</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%20%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M16%202.66663C8.63618%202.66663%202.66666%208.63616%202.66666%2016C2.66666%2023.3638%208.63618%2029.3333%2016%2029.3333C23.3638%2029.3333%2029.3333%2023.3638%2029.3333%2016C29.3333%208.63616%2023.3638%202.66663%2016%202.66663ZM10.6667%2016C10.6667%2013.0544%2013.0545%2010.6666%2016%2010.6666C18.9455%2010.6666%2021.3333%2013.0544%2021.3333%2016C21.3333%2018.9454%2018.9455%2021.3333%2016%2021.3333C13.0545%2021.3333%2010.6667%2018.9454%2010.6667%2016ZM5.33332%2016C5.33332%2010.1089%2010.1089%205.33329%2016%205.33329C21.8911%205.33329%2026.6667%2010.1089%2026.6667%2016C26.6667%2021.891%2021.8911%2026.6666%2016%2026.6666C10.1089%2026.6666%205.33332%2021.891%205.33332%2016Z%22%20fill%3D%22%2300ff9d%22%2F%3E%3Cpath%20d%3D%22M18%209.5L24%2016L18%2022.5%22%20stroke%3D%22%2300ff9d%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M14%2022.5L8%2016L14%209.5%22%20stroke%3D%22%2300ff9d%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Space Grotesk', 'sans-serif'],
+            },
+            colors: {
+              relay: {
+                dark: '#0a0a12',
+                card: '#13131f',
+                accent: '#00ff9d',
+                purple: '#7000ff',
+                surface: '#1c1c2e'
+              }
+            },
+            backgroundImage: {
+              'hero-pattern': "radial-gradient(circle at 50% 0%, rgba(112, 0, 255, 0.15) 0%, transparent 70%), radial-gradient(circle at 80% 50%, rgba(0, 255, 157, 0.1) 0%, transparent 50%)",
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'spin-slow': 'spin 20s linear infinite',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0a0a12;
+        color: #ffffff;
+      }
+      .glass-card {
+        background: rgba(19, 19, 31, 0.7);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      .gradient-text {
+        background: linear-gradient(135deg, #ffffff 0%, #a0aec0 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .accent-text {
+        background: linear-gradient(135deg, #00ff9d 0%, #00cc7e 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .micro-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        font-weight: 600;
+        color: rgba(255, 255, 255, 0.6);
+      }
+      .glass-pill {
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 100px;
+        padding: 6px 16px;
+        background: rgba(255, 255, 255, 0.02);
+        backdrop-filter: blur(8px);
+      }
+      .horizontal-line {
+        height: 1px;
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
